@@ -59,7 +59,7 @@
 - **Resultado Actual:** No ejecutado.
 - **Estado:** No ejecutado.
 
-:::writing{variant="document" id="62841"}
+writing{variant="document" id="62841"}
 ## 2. Registro de Usuarios (User Registration)
 
 ### TC-004 - Registro con datos válidos
@@ -127,4 +127,3 @@
 - **Resultado Esperado:** El sistema debe impedir el registro y mostrar mensajes de validación para los campos obligatorios.
 - **Resultado Actual:** No ejecutado.
 - **Estado:** No ejecutado.
-:::
