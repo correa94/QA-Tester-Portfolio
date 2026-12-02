@@ -127,3 +127,93 @@ writing{variant="document" id="62841"}
 - **Resultado Esperado:** El sistema debe impedir el registro y mostrar mensajes de validación para los campos obligatorios.
 - **Resultado Actual:** No ejecutado.
 - **Estado:** No ejecutado.
+
+## TC-007 - Visualizar catálogo de productos
+
+**ID del caso de prueba:** TC-007
+
+**Escenario:** Verificar que el catálogo de productos se visualice correctamente.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario puede acceder a la sección del catálogo de productos.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Navegar hasta la sección Catálogo de productos.
+3. Verificar que se muestren los productos disponibles.
+4. Comprobar que cada producto muestre su nombre, precio e imagen.
+
+**Datos de prueba:** Productos disponibles en el catálogo.
+
+**Resultado esperado:**
+El catálogo debe mostrar correctamente los productos disponibles, incluyendo sus respectivos nombres, precios e imágenes.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+---
+
+## TC-008 - Buscar un producto existente
+
+**ID del caso de prueba:** TC-008
+
+**Escenario:** Verificar que el usuario pueda buscar un producto existente en el catálogo.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El catálogo contiene productos disponibles.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Navegar hasta la sección Catálogo de productos.
+3. Ingresar el nombre de un producto existente en el campo de búsqueda.
+4. Hacer clic en el botón de búsqueda.
+5. Verificar los resultados obtenidos.
+
+**Datos de prueba:** Nombre del producto: Mancuerna.
+
+**Resultado esperado:**
+La aplicación debe mostrar el producto que coincide con el criterio de búsqueda ingresado.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+---
+
+## TC-009 - Buscar un producto inexistente
+
+**ID del caso de prueba:** TC-009
+
+Escenario: Verificar el comportamiento de la aplicación cuando se busca un producto que no existe en el catálogo.
+
+Precondiciones:
+
+La aplicación se encuentra disponible.
+
+El catálogo de productos está habilitado.
+
+Pasos de ejecución:
+
+1. Ingresar a la aplicación.
+
+2. Navegar hasta la sección Catálogo de productos.
+
+3. Ingresar un nombre de producto que no exista en el catálogo.
+
+4. Hacer clic en el botón de búsqueda.
+
+5. Verificar el resultado de la búsqueda.
+
+Datos de prueba: Nombre del producto: ProductoInexistente123.
+
+Resultado esperado:
+La aplicación debe mostrar un mensaje indicando que no se encontraron productos coincidentes con la búsqueda realizada.
+
+Resultado obtenido: Pendiente de ejecución.
+
+Estado: No ejecutado.
+
+(Add product catalog test cases (TC-007 to TC-009))
