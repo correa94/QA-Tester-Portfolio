@@ -217,3 +217,91 @@ Resultado obtenido: Pendiente de ejecución.
 Estado: No ejecutado.
 
 (Add product catalog test cases (TC-007 to TC-009))
+
+## TC-010 - Agregar un producto al carrito
+
+**ID del caso de prueba:** TC-010
+
+**Escenario:** Verificar que el usuario pueda agregar correctamente un producto al carrito de compras.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El catálogo de productos está habilitado.
+- Existe al menos un producto disponible en stock.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Navegar hasta la sección Catálogo de productos.
+3. Seleccionar un producto disponible.
+4. Hacer clic en el botón "Agregar al carrito".
+5. Acceder al carrito de compras.
+6. Verificar que el producto seleccionado aparezca en el carrito.
+
+**Datos de prueba:** Producto: Mancuerna.
+
+**Resultado esperado:**
+El producto seleccionado debe agregarse correctamente al carrito de compras y visualizarse con su nombre, precio y cantidad correspondiente.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+## TC-011 - Eliminar un producto del carrito
+
+**ID del caso de prueba:** TC-011
+
+**Escenario:** Verificar que el usuario pueda eliminar correctamente un producto del carrito de compras.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario tiene al menos un producto agregado al carrito.
+- El carrito de compras está habilitado.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Acceder al carrito de compras.
+3. Identificar el producto que se desea eliminar.
+4. Hacer clic en el botón "Eliminar" o "Quitar del carrito".
+5. Verificar que el producto haya sido eliminado.
+
+**Datos de prueba:** Producto: Mancuerna.
+
+**Resultado esperado:**
+El producto seleccionado debe eliminarse correctamente del carrito y dejar de visualizarse en la lista de productos agregados.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+## TC-012 - Verificar el precio total del carrito
+
+**ID del caso de prueba:** TC-012
+
+**Escenario:** Verificar que el precio total del carrito se calcule correctamente según los productos agregados.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario tiene acceso al carrito de compras.
+- Existen productos disponibles en el catálogo.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Navegar hasta la sección Catálogo de productos.
+3. Seleccionar un producto y verificar su precio.
+4. Agregar el producto al carrito.
+5. Repetir el procedimiento con un segundo producto.
+6. Acceder al carrito de compras.
+7. Verificar que el importe total coincida con la suma de los precios de los productos agregados.
+
+**Datos de prueba:**
+- Producto 1: Mancuerna - $25.000.
+- Producto 2: Barra - $30.000.
+- Cantidad: 1 unidad de cada producto.
+- Total esperado: $55.000.
+
+**Resultado esperado:**
+El carrito debe mostrar un importe total de $55.000, correspondiente a la suma de los precios de ambos productos.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
