@@ -413,3 +413,100 @@ La aplicación debe mostrar un importe final de $55.000, correspondiente a la su
 **Resultado obtenido:** Pendiente de ejecución.
 
 **Estado:** No ejecutado.
+
+
+
+## TC-016 - Intentar agregar un producto sin stock
+
+**ID del caso de prueba:** TC-016
+
+**Escenario:** Verificar que el usuario no pueda agregar al carrito un producto que no tiene unidades disponibles.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El catálogo de productos está habilitado.
+- Existe un producto registrado con stock igual a cero.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Navegar hasta la sección Catálogo de productos.
+3. Seleccionar un producto que no tenga unidades disponibles.
+4. Intentar agregar el producto al carrito.
+5. Verificar el comportamiento de la aplicación.
+
+**Datos de prueba:**
+- Producto: Mancuerna.
+- Stock disponible: 0 unidades.
+
+**Resultado esperado:**
+La aplicación debe impedir que el producto se agregue al carrito y mostrar un mensaje indicando que no hay unidades disponibles.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+
+## TC-017 - Verificar que no se permitan cantidades negativas
+
+**ID del caso de prueba:** TC-017
+
+**Escenario:** Verificar que la aplicación no permita ingresar cantidades negativas de productos en el carrito de compras.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario tiene al menos un producto agregado al carrito.
+- El carrito de compras está habilitado.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Acceder al carrito de compras.
+3. Identificar un producto agregado.
+4. Ubicar el campo correspondiente a la cantidad del producto.
+5. Intentar ingresar un valor negativo, por ejemplo -1.
+6. Confirmar el cambio o actualizar la cantidad.
+7. Verificar el comportamiento de la aplicación.
+
+**Datos de prueba:**
+- Producto: Mancuerna.
+- Cantidad ingresada: -1.
+
+**Resultado esperado:**
+La aplicación debe impedir el ingreso de cantidades negativas y mostrar un mensaje de validación o mantener la cantidad anterior sin modificarla.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+
+
+## TC-018 - Verificar que el carrito mantenga los productos al actualizar la página
+
+**ID del caso de prueba:** TC-018
+
+**Escenario:** Verificar que los productos agregados al carrito permanezcan después de actualizar la página.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario tiene al menos un producto agregado al carrito.
+- El carrito de compras está habilitado.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Navegar hasta la sección Catálogo de productos.
+3. Seleccionar un producto disponible.
+4. Agregar el producto al carrito.
+5. Acceder al carrito de compras.
+6. Verificar que el producto aparezca correctamente.
+7. Actualizar la página del navegador.
+8. Volver a verificar el contenido del carrito.
+
+**Datos de prueba:**
+- Producto: Mancuerna.
+- Cantidad: 1 unidad.
+
+**Resultado esperado:**
+El producto debe permanecer en el carrito después de actualizar la página, conservando su nombre, precio y cantidad.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
