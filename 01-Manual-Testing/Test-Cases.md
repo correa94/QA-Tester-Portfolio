@@ -305,3 +305,111 @@ El carrito debe mostrar un importe total de $55.000, correspondiente a la suma d
 **Resultado obtenido:** Pendiente de ejecución.
 
 **Estado:** No ejecutado.
+
+
+## TC-013 - Completar una compra correctamente
+
+**ID del caso de prueba:** TC-013
+
+**Escenario:** Verificar que el usuario pueda completar correctamente el proceso de compra.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario tiene al menos un producto agregado al carrito.
+- El usuario se encuentra autenticado.
+- El proceso de Checkout está habilitado.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Iniciar sesión con un usuario válido.
+3. Acceder al carrito de compras.
+4. Verificar que los productos seleccionados se encuentren en el carrito.
+5. Hacer clic en el botón "Finalizar compra".
+6. Completar los datos de envío y facturación solicitados.
+7. Seleccionar un método de pago disponible.
+8. Confirmar la compra.
+9. Verificar que la aplicación muestre un mensaje de confirmación del pedido.
+
+**Datos de prueba:**
+- Usuario: usuario válido.
+- Producto: Mancuerna.
+- Cantidad: 1 unidad.
+- Método de pago: Disponible en la aplicación.
+
+**Resultado esperado:**
+La aplicación debe procesar correctamente la compra y mostrar un mensaje de confirmación con los datos correspondientes al pedido.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+
+## TC-014 - Intentar comprar sin completar los datos obligatorios
+
+**ID del caso de prueba:** TC-014
+
+**Escenario:** Verificar que la aplicación impida finalizar una compra cuando faltan datos obligatorios.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario inició sesión correctamente.
+- El usuario tiene al menos un producto agregado al carrito.
+- El proceso de Checkout está habilitado.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Iniciar sesión con un usuario válido.
+3. Acceder al carrito de compras.
+4. Hacer clic en el botón "Finalizar compra".
+5. Dejar vacío uno o más campos obligatorios del formulario de compra.
+6. Intentar confirmar la compra.
+7. Verificar el comportamiento de la aplicación.
+
+**Datos de prueba:**
+- Nombre: Campo vacío.
+- Dirección de envío: Campo vacío.
+- Código postal: Campo vacío.
+
+**Resultado esperado:**
+La aplicación debe impedir que se complete la compra y mostrar mensajes de validación indicando cuáles son los campos obligatorios que deben completarse.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
+
+
+
+## TC-015 - Verificar el importe final de la compra
+
+**ID del caso de prueba:** TC-015
+
+**Escenario:** Verificar que el importe final de la compra se calcule correctamente durante el proceso de Checkout.
+
+**Precondiciones:**
+- La aplicación se encuentra disponible.
+- El usuario inició sesión correctamente.
+- El usuario tiene productos agregados al carrito.
+- El proceso de Checkout está habilitado.
+
+**Pasos de ejecución:**
+1. Ingresar a la aplicación.
+2. Iniciar sesión con un usuario válido.
+3. Acceder al carrito de compras.
+4. Verificar los productos y sus respectivos precios.
+5. Hacer clic en el botón "Finalizar compra".
+6. Revisar el resumen de la compra.
+7. Verificar que el importe final coincida con la suma de los productos y los costos adicionales aplicables.
+
+**Datos de prueba:**
+- Producto 1: Mancuerna - $25.000.
+- Producto 2: Barra - $30.000.
+- Cantidad: 1 unidad de cada producto.
+- Costo de envío: $0.
+- Total esperado: $55.000.
+
+**Resultado esperado:**
+La aplicación debe mostrar un importe final de $55.000, correspondiente a la suma de ambos productos, sin diferencias en el cálculo.
+
+**Resultado obtenido:** Pendiente de ejecución.
+
+**Estado:** No ejecutado.
